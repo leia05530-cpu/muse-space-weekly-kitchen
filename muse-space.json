@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "厨房一周菜单",
+  "version": "1.0.0",
+  "category": "生活",
+  "tags": [
+    "一周菜单",
+    "排菜",
+    "购物清单",
+    "冰箱管理"
+  ],
+  "summary": "一周三餐排菜生成购物清单，冰箱先吃不浪费",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}

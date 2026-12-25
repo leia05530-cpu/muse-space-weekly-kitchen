@@ -1,0 +1,8 @@
+{
+  "description": "一周三餐排菜购物清单冰箱先吃菜谱",
+  "entry": "client/dist/index.html",
+  "name": "厨房一周菜单",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "weekly-kitchen"
+}
